@@ -1,0 +1,264 @@
+# BOILER PLATE  = it a mandotary (necessary) code to run a code , and we can use this code multiple of time.
+
+# TAGS = tags are container where we write some texts , and every tags gives different types of functionalities.
+*  TAGS TYPES = 1. container tag - opening tags or closing tag  hota hai (<> , </>tags)
+             2. empty tag - opening tag . iss tag mai closing tag nhi hota hai.
+# Anchor tag ( <a> ) = Its primary purpose is to create hyperlinks , which allow users to click  and navigate from one web pages to another , or to a specific section  within the same page . 
+                      * The href Attributes : This is the most important part of the tag . Its stand  for "hypertext reference" and specifies the destination URL or link . 
+                      * Clickable Text : The text you place between the opening <a> and closing </a> tags becomes  the visible , clickable linkon the screen .
+# COMMON ATTRIBUTES USED WITH <a> :
+* target="_blank" : open the linked document in a new browser tab or window . 
+* download : prompts the user to download the linked file instead of navigating to it .
+*href="mallo:example@email.com" : opens the user's default  email client to send a email.
+
+   # HEADING TAG  : There are 6 heading tag. <h1>, <h2> , <h3> , <h4> , <h5>, <h6>.
+   <h1> = h1 is the largest heading tag
+   <h2> = h2 is the smallest heading tag
+
+HR se horizontal group bnta skta hai. or bold likh deta hai.
+BR brake kr deta hai tag ko.
+# PARAGRAPH TAG = <p>Yeh ek paragraph hai.</p>
+                 <p> opening tag hai aur </p> closing tag hai
+                 Iske beech mein jo bhi text likha jata hai, wo ek paragraph ki tarah display hota hai.
+
+#FORM = form ke structure hai jo user ka data collect yh store krta hai.
+# <img src> = image print krn ke liye <img src> yh likte hai or image ke size ko badale ke liye <img widht="" src="" alt="">  likhte hai...
+
+# COMMENTS =  comment  code ko read toh krta hai pr compile nhi krta , comment readability ko badhane ke liye use kiya jata hai.
+
+# ATTRIBUTE : ATTRIBUTE kisi bhi code ke extra feacture ko difine krta hai , html ke extra feature ke tag  or kisi bhi tag ko extra feature deta hai. yh humse opening tag mai use hota hai.
+<style = "background-color: aqua> for ex.
+<b> - Bold text
+<br> - brake tag
+<pr> - iss tag mai aap jis prakar se apna content rkte hai yh usse praker se uss content ko show krta hai.
+<strong> - Important text
+<u> - under line
+<s> - strike
+<i> - Italic text
+<em> - Emphasized text
+<mark> - Marked text
+<small> - Smaller text
+<del> - Deleted text
+<ins> - Inserted text
+<sub> - Subscript text 
+<sup> - Superscript text : isme power lgte hai jaise 2 ka square
+
+ # ORDER list= order list mai cheezye sequence mai hote hai. issme  no. mai cheeze hote hai.
+ <ol>= iske andr hum type likte hai  jaise 1 se list ko represent krna hai yh A se usko <ol> ke andr likhte hai .
+   :- i.e. <ol type = A yh 1>. 
+#  UN-ORDERED list = issme chezye symbol mai hote hai or sequence mai nhi .
+hote hai. 
+# unordered list mai kuch attribute kam nhi krte hai.
+<ul> mai type ki jagah style attribute use krte hai. yh unorder mai use hota hai.
+:- <ul style = "list-style-type: circle, square, triangle yh reactangle>.
+
+# <li> = yh list item tag hai.
+
+
+* Nested = Ek list ke andr ek or list nexted mai hote hai.
+         :-  nexted mai list mai jo jiske andr rhega voh just uske niche or bagal mai aayega.
+
+#**#  Agr humko jldi se table mai row  or column bna hai toh hum yh likhna kr row and column jldi se print kr skte hai : [  table>(tr>td*3)*3 ]
+
+
+
+:: <dl> — Description List (poore list ka wrapper).
+:: <dt> — Description Term (jis term ya naam ko define karna hai).
+:: <dd> — Description Definition (us term ki explanation/detail).
+
+<dl>
+  <dt>HTML</dt>
+  <dd>Web pages banane ki markup language.</dd>
+</dl>
+
+for ex. = <dl>
+  <dt>Coffee</dt>
+    <dd>Ek garam peya padarth.</dd>
+  <dd>Kaali ya doodh ke saath serve hota hai.</dd>
+</dl>
+
+# FRONTEND / UI = Jo bhi wed page hum open krte hai uske samne mtlb screen mai jo bhi dekhta hai voh uska frontend / ui hota hai.
+# BACKEND = Brain of web application.
+            Web page ke piche jo bhi logical cheezye hote hai voh sb backend ke istamal se hota hai. 
+# DATA BASE LAYER = Jo bhi data aap store kroge voh sidhe DB layer mai store kroge . 
+
+row =  <tr></tr>
+column = <td></td>
+
+## TABLE TAG = 1. Table tag ek container tag hai jisme open or closing tag hote hai.
+               2. Agr hume column bana ho toh row bna hoga.
+               3. Jb bhi hum koi hum new row bnayege  toh by default voh row 1 ke niche aayege.
+# ROW SPAN =  1. Row span apne just neeche wle row ka space le leta hai or row span ek attribute hai. 
+              2. Row span mai hume batana padta hai ki kitna space dene  hai  or  no. dena padta hai.
+
+
+## Table bnane ke liye hum ; thead , tbody or tfoot ka istemal krte hai.
+1) thead ka tag <thead></thead> - iska use hum table ki head ke liye krte hai.
+2) tbody ka tag <tbody></tbody> - iska use hum ke ande ke body ke iye use krte hai.
+3) 
+
+# Column span = colspan stands for "column span." it is an attribute used inside table data (<td>) or table header (<th>) tags.
+                              It is an attribute used to merge two or more columns in a table row inta a single cell.
+
+## NOTE = 1. Agr hume browser mai kuch bhi dekha na ho toh hume code body tag ke andr likhna hoga. 
+          2. .html ek extension . 
+
+                  ## FORM ##
+
+*  Hum name yh kuch bhi heading likhne ke kiya <h1> to <h6> mai bhi likh skte hai <p></p>  mai bhi likh skte hai or <label></label> mai bhi likh skte hai .
+  
+# PLACEHOLDER =  placeholder ek demo tag hai jo humko bata ta hai ki kis type se name likhna hai .
+
+
+# CSS = CSS styling ke liye use hota hai jaise color , font , border etc.
+CSS = cascading style sheets.
+It is used for wedpages
+
+# WEB PAGES = one sigle doc or file online . 
+
+# WEBSITES = A collection of many web pages grouped together under one name (like a book made of paper pages)
+           Collection of webpages are called websites.
+
+# CSS  =  we can use css in three ways ;
+     1. Inline css  = we use css in opening tag . 
+
+     2. Internal css = 
+     
+     p{
+                color: rgb(68, 184, 128);
+        font-size: 20px;
+    }
+
+    img{
+        width: 300px;
+        height: 400px;
+    } 
+
+     3. External css =  external css mai hum new file bnte hai.
+                        new file ko link krna hai html ke or uss time humko yh dekhna padega ki css file ka naam sahi rhe.
+
+font  - 
+        id - kis bhi unique cheezo mai hum id dete hai . 
+     id ko hastag ke sath target krte hai
+     id unique featue ke liye use kte hai
+
+class -  ek se jyda element ko target yh same feature dena ho toh hum class use krenge .
+         class ko .(dot) ke sath target krte hai.
+
+         # id ki priority class se jyda hota hai. agr humne kis ek tag ko class or id  dono diya hai or humne class or id ki  property
+(font,color) bhi same rkhe hai toh tag id ko priority ko rkte hue uske property ko use krega kyuki id ki priority high hai .
+
+
+div tag = iss tag se sare desinging hote hai
+
+# div tag = 1) div ek rectangular box hota hai jiska by default kuch width hota hai lekin height zero(0) hota hai, isliye width humhe dikhaai nahi deta
+2) or div ka koi color nai hota hai .
+3) yh container tag hai.
+4) agr hum div ko koi bhi height nhi de or uske andr koi bhi element ko rkhe toh by default voh element ka height le leta hai.
+5) agr hum ek se jyda div ko bnaye toh sare div ek dusre ke neche aayege.
+6) div ko center lane ke liye yh likhte hai:
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+7) agr hume ek se jyda element ko rkhna ho toh usko hum div mai rkte hai.
+
+
+1)agr hume confirm ho ki element ko width , height,  font size ki surity ho ki mujhe usko widht height itna hi dena ho 
+2)agr hue confirm nhii ho ki font size kitna ho yh widthor height kita ho  toh hum px use k lenge
+
+##  CSS ka bolier plate:
+     *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}html,body{
+    width:100%;
+    height:100%;
+}
+
+
+IMP NOTE ; agr hume kis dive ke upr koi element ko dekhna ho toh hum toh uss element ko code mai div ke andr likhenge/bnayege.
+
+
+Q. Style tag head tag ke niche kyuu aata hai ?
+=> HTML me <style> tag ko <head> ke andar (niche) rakhna web standards aur performance ke liye zaroori hota hai. Technical terms me kahein toh iske piche FOUC (Flash of Unstyled Content) se bachna aur ek smooth user experience dena main reason hai.
+
+git hub mai index.html main file bana jata hai.
+
+
+# margin :
+1) hum margin always us element ko dete hai jisko hume move kran ho yh space dena ho or element ko margin dene pe alternate jagah se space le leta hai
+
+#padding :
+1)padding hum hamesha parent element ko dete hai.
+
+STYLE CSS:
+
+        Step - 1: Create main div uske height or weight 100% phir ussme background image de denge. 
+Step - 2 :phir uske baad top layer baya height or weight 100% kr de phir uske baad uske opacity kaam kr dee or tarnsparency kr de.
+Step - 3 : ab layer ke upr ke div bnege uske height or width apne hisb de denge or background color white  de denge 
+center ke liye :
+position : absolute, top 50% , left 50% , transform : transform : translate(-50%,-50%) , width , text-align.
+
+
+# POSITION IN CSS -  1) agr humne kisi bhi element ko position absolute diya toh voh element top layer mai aa jayega or humne agr usko move krvaya toh wo apne just after  element ko move liye bina space le lega...
+                     2) hum postion absolute tb use krte hai jb hume  ki single element ko move kwana ho lekin usss element ke krn uske next  element effect ko koi effect na ho .
+                     3) hum position absolute mai - top , left , right , bottom properties use krte hai
+
+  Q.1) How intenet is working with block diagram ? , what is web page, web site , intenet ?
+
+ Q.2) HTTPS or HTTP diffrence ?
+
+                                     ##Display flex##
+
+Display Flex - We always displayflex to give parent div or jase hi ham parent div ko display flex diya toh vo left to right align ho jayenge.
+jase hi ham div ko displayflex dete h vase hi do axis active ho jata h.
+
+1- main axis - x axis- agr hame x-axis me move karna h toh justify content use karte h.
+2-cross axis - y-axis- agr hame y-axis me move karna h toh aling item ka use karenge.
+
+block element hamesha 100%  widht use karta h screen ka or vo block element parents rule follow karta h.
+
+inline element by default apne andar wale element ki width leta h .
+
+block eliment 100% width leta hai humare screen ka or vo block eliment parents rule follw karta hai
+in line eliment by difault aapne undar vale eliment ki width leta hai
+block eliment meit support height and width property
+inline eliment can't support height and width property
+
+
+ Display-flex = 1) hum display flex hamesha parent div ko denge or jis hi hum parent ko display flex ko denge toh uske andr ke element left to right  shift/align hojayege
+               2) jis he hum display flex dete hai div ko vaise hi do axis active ho jata hai.
+
+1. main axis - x axis - justify-content property
+
+2. cross axis - y axis - align item 
+
+
+kis bhi element ko shadow ko dene ke liye : box-shadow: x y blur spread color;
+                                                       i.e 10px 20px 5px red
+
+
+element ko rotate kr ne ke liye : transform: rotate(20deg)or (-20deg) likhte hai
+
+
+
+
+VS code microsoft ne bnya hai.
+Visual Studio Code (VS Code) ko Microsoft ne banaya tha.
+Company: Microsoft
+First announced: 29 April 2015
+First stable version: 14 April 2016
+Type: Source Code Editor
+Developer: Microsoft
+
+
+Q. VS Code ko kyu banaya gaya tha?
+Microsoft ne VS Code ko developers ki coding ko easy aur fast banane ke liye banaya tha.
+Main Reasons:
+Code likhne aur edit karne ke liye.
+Coding errors ko find aur debug karne ke liye.
+Multiple programming languages support karne ke liye.
+Extensions ke through new features add karne ke liye.
+Coding projects ko easily manage karne ke liye.
